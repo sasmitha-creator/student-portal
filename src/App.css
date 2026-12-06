@@ -1,0 +1,113 @@
+#root {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  border: 0;
+  text-align: left;
+  display: block;
+}
+
+body {
+  min-width: 320px;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.15);
+}
+
+nav h2 {
+  color: #fff;
+  font-size: 1.35rem;
+}
+
+nav a {
+  padding: 8px 10px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+main {
+  width: calc(100% - 32px);
+  box-sizing: border-box;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+  scroll-margin-top: 24px;
+}
+
+main h2 {
+  margin-bottom: 28px;
+  font-size: 1.65rem;
+}
+
+label {
+  color: #334155;
+  font-weight: 600;
+}
+
+input,
+select {
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: #fff;
+  color: #0f172a;
+  font: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #0f766e;
+  outline: 3px solid rgba(15, 118, 110, 0.18);
+}
+
+button {
+  font-weight: 600;
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+button:hover {
+  filter: brightness(0.9);
+  transform: translateY(-1px);
+}
+
+button:focus-visible {
+  outline: 3px solid rgba(15, 118, 110, 0.3);
+  outline-offset: 3px;
+}
+
+main > div:last-child {
+  border-left: 4px solid #16a34a;
+}
+
+footer {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+@media (max-width: 520px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  nav > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  main {
+    margin-top: 24px !important;
+    padding: 20px !important;
+  }
+}
